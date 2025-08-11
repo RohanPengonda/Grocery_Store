@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Bakery and Milk",
+    "items": "11 items",
+    "img": "/category/burger.png",
+    "bg": "bg-green-200"
+  },
+  {
+    "title": "Organic Kiwi",
+    "items": "6 items",
+    "img": "/category/kiwi.png",
+    "bg": "bg-yellow-200"
+  },
+  {
+    "title": "Peach",
+    "items": "6 items",
+    "img": "/category/peach.png",
+    "bg": "bg-green-200"
+  },
+  {
+    "title": "Read Apple",
+    "items": "10 items",
+    "img": "/category/apple.png",
+    "bg": "bg-pink-200"
+  },
+  {
+    "title": "Snacks",
+    "items": "12 items",
+    "img": "/category/Snacks.png",
+    "bg": "bg-amber-200"
+  },
+  {
+    "title": "Vegetables",
+    "items": "6 items",
+    "img": "/category/vegetables.png",
+    "bg": "bg-purple-200"
+  },
+  {
+    "title": "Strawberry",
+    "items": "10 items",
+    "img": "/category/strawberry.png",
+    "bg": "bg-green-200"
+  },
+  {
+    "title": "Black plum",
+    "items": "5 items",
+    "img": "/category/blackberry.png",
+    "bg": "bg-pink-200"
+  },
+  {
+    "title": "Custard apple",
+    "items": "10 items",
+    "img": "/category/custard_apple.png",
+    "bg": "bg-green-200"
+  },
+  {
+    "title": "Coffee & Tea",
+    "items": "6 items",
+    "img": "/category/coffee.png",
+    "bg": "bg-pink-200"
+  }
+]

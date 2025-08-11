@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Bakery and Milk",
+    "category": "Fresh Fruit",
+    "rating": 2,
+    "reviews": 1,
+    "price": 20.50,
+    "oldPrice": 22.55,
+    "discount": 10,
+    "image": "/category/burger.png"
+  },
+  {
+    "id": 2,
+    "title": "Organic Kiwi",
+    "category": "Fresh Fruit",
+    "rating": 4,
+    "reviews": 12,
+    "price": 15.99,
+    "oldPrice": 17.77,
+    "discount": 10,
+    "image": "/category/kiwi.png"
+  },
+  {
+    "id": 3,
+    "title": "Peach",
+    "category": "Fresh Fruit",
+    "rating": 5,
+    "reviews": 8,
+    "price": 18.75,
+    "oldPrice": 20.83,
+    "discount": 10,
+    "image": "/category/peach.png"
+  },
+  {
+    "id": 4,
+    "title": "Read Apple",
+    "category": "Fresh Fruit",
+    "rating": 3,
+    "reviews": 6,
+    "price": 12.50,
+    "oldPrice": 13.88,
+    "discount": 10,
+    "image": "/category/apple.png"
+  },
+  {
+    "id": 5,
+    "title": "Snacks",
+    "category": "Fresh Fruit",
+    "rating": 4,
+    "reviews": 20,
+    "price": 9.99,
+    "oldPrice": 11.10,
+    "discount": 10,
+    "image": "/category/Snacks.png"
+  },
+  {
+    "id": 6,
+    "title": "Vegetables",
+    "category": "Fresh Fruit",
+    "rating": 5,
+    "reviews": 15,
+    "price": 14.30,
+    "oldPrice": 15.89,
+    "discount": 10,
+    "image": "/category/vegetables.png"
+  },
+  {
+    "id": 7,
+    "title": "Strawberry",
+    "category": "Fresh Fruit",
+    "rating": 4,
+    "reviews": 14,
+    "price": 16.20,
+    "oldPrice": 18.00,
+    "discount": 10,
+    "image": "/category/strawberry.png"
+  },
+  {
+    "id": 8,
+    "title": "Black plum",
+    "category": "Fresh Fruit",
+    "rating": 3,
+    "reviews": 7,
+    "price": 11.80,
+    "oldPrice": 13.11,
+    "discount": 10,
+    "image": "/category/blackberry.png"
+  },
+  {
+    "id": 9,
+    "title": "Custard apple",
+    "category": "Fresh Fruit",
+    "rating": 5,
+    "reviews": 9,
+    "price": 13.99,
+    "oldPrice": 15.55,
+    "discount": 10,
+    "image": "/category/custard_apple.png"
+  },
+  {
+    "id": 10,
+    "title": "Coffee & Tea",
+    "category": "Fresh Fruit",
+    "rating": 4,
+    "reviews": 18,
+    "price": 22.50,
+    "oldPrice": 25.00,
+    "discount": 10,
+    "image": "/category/coffee.png"
+  }
+]
