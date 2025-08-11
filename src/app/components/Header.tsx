@@ -10,7 +10,7 @@ import { IoIosArrowRoundForward } from "react-icons/io";
 const Header = () => {
   const [searchQuery, setSearchQuery] = useState("");
 
-  const handleSearch = (e) => {
+  const handleSearch = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     console.log("Search query:", searchQuery);
     // Handle search functionality here
